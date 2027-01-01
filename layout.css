@@ -1,0 +1,26 @@
+.site-header, .mobile-nav, .rz-footer {
+  --brand: #204BB0; --deep: #102A6B; --on-deep: #C5D2F2; --radius: 16px;
+  --gold: #204BB0; --gold-dark: #102A6B; --gold-soft: var(--accent);
+  line-height: normal;
+}
+body .nav-link:is(:hover, .active), body .mobile-nav nav a:hover { color: var(--accent); }
+body .nav-link.active::after { background: var(--accent); }
+body :is(.header-contact, .mobile-call, button.mobile-menu-btn) { background: var(--brand); color: #fff; box-shadow: none; }
+
+body .rz-footer { background: #0C1838; color: #fff; border: 0; border-radius: 40px 40px 0 0; }
+body .rz-footer-container { min-height: 0; width: min(1180px, 92%); padding: 72px 0 32px; display: grid; grid-template-columns: 1fr 2fr; gap: 56px; }
+body .rz-footer-right, body .rz-footer-center { width: auto; margin: 0; padding: 0; align-items: flex-start; }
+body .rz-footer :is(.rz-logo-text strong, .rz-copyright strong) { color: #fff; }
+body .rz-footer :is(.rz-logo-text small, .rz-copyright, .rz-contact-item, .rz-footer-nav a) { color: var(--on-deep); }
+body .rz-footer :is(.rz-contact-icon, .rz-social a) { color: #fff; border-color: rgb(255 255 255 / .3); }
+body .rz-footer-button { align-self: stretch; justify-content: space-between; height: auto; padding: 28px 32px; border: 0; border-radius: var(--radius); background: var(--brand); color: #fff; font-size: clamp(24px, 3vw, 36px); font-weight: 800; }
+body .rz-footer-nav { align-self: stretch; justify-content: space-between; gap: 20px; margin-top: 32px; padding-block: 24px; border-block: 1px solid rgb(255 255 255 / .16); }
+body .rz-footer a:hover, body .rz-footer :is(.rz-contact-item, .rz-footer-nav a):hover { color: #fff; }
+body .rz-footer-nav a::after { background: #fff; }
+body .rz-social a { border-radius: 50%; }
+body .rz-social a:hover { background: var(--brand); }
+
+body :is(.header-contact, .rz-footer-button) { transition: transform .25s ease, box-shadow .25s ease, background-color .25s ease; }
+body :is(.header-contact, .rz-footer-button):hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgb(32 75 176 / .32); }
+
+@media (max-width: 900px) { body .rz-footer-container { grid-template-columns: 1fr; gap: 32px; } }

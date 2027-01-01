@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="pageTitle">مقال | رواد الظل</title>
+<meta name="description" id="pageDescription" content="">
+<meta name="keywords" id="pageKeywords" content="">
+<meta name="theme-color" content="#204BB0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="dark-mode.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="footer.css">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+body.al{--accent:#204BB0;--page:#F3F5F9;--card:#fff;--ink:#0C1838;--mut:#5B6780;--line:#DCE1EC;--hero:#DCE5FA;margin:0;background:var(--page);color:var(--ink);overflow-x:clip}
+html[data-theme="dark"] body.al{--accent:#8FAEFF;--page:#0A1020;--card:#121B33;--ink:#EAEFFA;--mut:#A9B5D0;--line:#24304F;--hero:#17213B}
+.ft .w{width:min(1180px,92%);margin-inline:auto}
+body.al .header-contact,body.al button.mobile-menu-btn{background:#204BB0;color:#fff;box-shadow:none}
+.article-page{max-width:900px;margin:0 auto;padding:120px 16px 88px}
+.article-breadcrumb{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px;color:var(--mut);font-size:14px}
+.article-breadcrumb a{color:var(--mut);text-decoration:none}.article-breadcrumb a:hover{color:var(--accent)}
+.article-category-badge{display:inline-block;padding:4px 14px;border-radius:8px;background:#204BB0;color:#fff;font-size:13px;font-weight:700}
+.article-title{margin:14px 0;font-size:clamp(28px,5vw,46px);line-height:1.6;color:var(--ink)}
+.article-meta{display:flex;flex-wrap:wrap;gap:18px;color:var(--mut);font-size:14px;padding-bottom:20px;margin-bottom:28px;border-bottom:1px solid var(--line)}
+.article-cover{overflow:hidden;border-radius:16px;margin-bottom:32px}.article-cover img{display:block;width:100%;max-height:520px;object-fit:cover}
+.article-excerpt{padding:18px 22px;margin-bottom:28px;border-radius:12px;background:var(--card);border-inline-start:4px solid var(--accent);font-size:19px;font-weight:700;line-height:1.9}
+.article-body{font-size:18px;line-height:2.1;overflow-wrap:anywhere}
+.article-body h2,.article-body h3{color:var(--ink);line-height:1.6;margin:32px 0 12px}
+.article-body a{color:var(--accent)}.article-body img{max-width:100%;height:auto;border-radius:12px}
+.article-back{display:inline-flex;gap:10px;align-items:center;margin-top:44px;padding:13px 26px;border-radius:12px;background:#204BB0;color:#fff;font-weight:700;text-decoration:none}
+.article-back:hover{background:#0C1838}
+.article-loading,.article-not-found{text-align:center;padding:90px 16px;color:var(--mut)}
+.article-not-found a{display:inline-block;margin-top:14px;color:var(--accent);font-weight:700}
+</style>
+</head>
+<body class="al">
+<header class="site-header">
+<div class="header-container">
+<a href="index.html" class="brand-logo"><img src="images/logo.png" data-settings-logo alt="رواد الظل"><span class="brand-name"><strong data-settings="siteName">رواد الظل</strong><small data-settings="siteNameEn">ROAD ALZILL</small></span></a>
+<nav class="main-nav"><span class="nav-pill" aria-hidden="true"></span><a href="index.html" class="nav-link">الرئيسية</a><a href="about.html" class="nav-link">من نحن</a><a href="services.html" class="nav-link">خدماتنا</a><a href="categories.html" class="nav-link">تصنيفاتنا</a><a href="store.html" class="nav-link">المتجر</a><a href="articles-list.html" class="nav-link active">المقالات</a><a href="cart.html" class="nav-link cart-badge"><i class="fa-solid fa-cart-shopping cart-icon"></i><span class="cart-text">سلة المشتريات</span><span class="cart-count" id="cartCountBadge" style="display:none;">0</span></a></nav>
+<a href="cart.html" class="mobile-cart-btn" aria-label="سلة المشتريات"><i class="fa-solid fa-cart-shopping"></i><span class="mobile-cart-count" id="mobileCartCount" style="display:none;">0</span></a>
+<a href="tel:+201000000000" data-settings-href="tel:phoneIntl" class="header-contact"><i class="fa-solid fa-phone"></i> كلّمنا الآن</a>
+<button class="mobile-menu-btn" aria-label="فتح قائمة الأقسام"><i class="fa-solid fa-bars"></i><span class="mobile-menu-label">أقسامنا</span></button>
+<button type="button" class="cord" id="themeToggle" aria-label="تبديل الوضع الداكن" title="شدّ الحبل"><span class="cord-knob"></span></button>
+</div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+<div class="mobile-nav-head"><img src="images/logo.png" data-settings-logo alt="رواد الظل"><button id="mobileClose" aria-label="إغلاق"><i class="fa-solid fa-xmark"></i></button></div>
+<nav><a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a href="services.html">خدماتنا</a><a href="categories.html">تصنيفاتنا</a><a href="store.html">المتجر</a><a href="articles-list.html">المقالات</a><a href="cart.html">سلة المشتريات</a></nav>
+<a href="tel:+201000000000" data-settings-href="tel:phoneIntl" class="mobile-call"><i class="fa-solid fa-phone"></i> كلّمنا الآن</a>
+</div>
+
+<main class="article-page" id="articlePage">
+<div class="article-loading">جاري تحميل المقال...</div>
+</main>
+<footer class="ft" id="contact" dir="rtl"><div class="w">
+<div class="ft-cta"><div><h2>عندك بوابة أو شغل حديد؟</h2><p>ابعتلنا صورة المكان والمقاس التقريبي.</p></div><div class="ft-btns"><a class="wa" data-wa href="https://wa.me/201000000000" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> واتساب</a><a class="ghost" href="tel:+201000000000" data-settings-href="tel:phoneIntl"><i class="fa-solid fa-phone"></i> اتصل بينا</a></div></div>
+<div class="ft-main"><a href="index.html" class="ft-logo rz-logo-text"><strong data-settings="siteName">رواد الظل</strong><small data-settings="siteNameEn">ROAD ALZILL</small></a>
+<nav><a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a href="services.html">خدماتنا</a><a href="categories.html">تصنيفاتنا</a><a href="store.html">المتجر</a><a href="cart.html">السلة</a></nav></div>
+<div class="ft-info"><a href="tel:+201000000000" data-settings-href="tel:phoneIntl"><i class="fa-solid fa-phone"></i><span data-settings="phone">01000000000</span></a><a href="mailto:info@roadalzill.com" data-settings-href="mailto:email"><i class="fa-solid fa-envelope"></i><span data-settings="email">info@roadalzill.com</span></a><span><i class="fa-solid fa-location-dot"></i><span data-settings="address">مصر - القاهرة</span></span><span class="ft-copy">© 2026 <span data-settings="siteName">رواد الظل</span></span></div>
+</div></footer>
+
+<script src="script.js"></script>
+<script src="cart.js"></script>
+<script src="article.js"></script>
+<script src="dark-mode.js"></script>
+<script src="settings-loader.js"></script>
+<script src="header-cord.js"></script>
+<script src="site-header.js"></script>
+</body>
+</html>

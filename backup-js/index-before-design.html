@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رواد الظل | هياكل معدنية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="dark-mode.css">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<style>
+
+:root {
+  --brand: #204BB0; --deep: #102A6B; --navy: #0C1838; --on-deep: #C5D2F2;
+  --accent: #204BB0; --page: #fff; --soft: #F3F5FB; --card: #fff;
+  --ink: #101828; --muted: #5B6780; --line: #DCE3F2;
+  --gold: #204BB0; --gold-dark: #102A6B; --radius: 16px;
+}
+html[data-theme="dark"] {
+  --accent: #8FAEFF; --page: #0A1020; --soft: #111A31; --card: #17213B;
+  --ink: #EAEFFA; --muted: #A9B5D0; --line: #24304F;
+}
+
+body, body :is(.rw-about-area, .rw-stats-section, .rw-about-section, .rw-special-services,
+  .rw-products, .process-section, .projects-section, .shadow-articles-section) { background: var(--page); color: var(--ink); }
+body :is(.rw-about-area, .rw-special-services, .rw-products, .process-section,
+  .projects-section, .shadow-articles-section) { font-family: "zain", Tahoma, sans-serif; }
+body :is(.rw-special-services, .process-section, .shadow-articles-section) { padding-block: 96px; }
+body :is(.rw-products, .projects-section) { padding-block: 96px; background: var(--soft); }
+
+body :is(.rw-services-header, .rw-products-header, .process-header, .projects-header, .shadow-articles-header) {
+  max-width: 720px; margin: 0 auto 56px; text-align: center;
+}
+body :is(.rw-services-header h2, .rw-products-header h2, .process-title, .projects-header h2,
+  .shadow-articles-header h2, .rw-about-title) {
+  color: var(--ink); font-size: clamp(32px, 4vw, 46px); font-weight: 800; letter-spacing: 0; line-height: 1.35;
+}
+body :is(.rw-services-header h2 span, .projects-header h2 span, .projects-small-title, .project-category,
+  .shadow-article-category) { color: var(--accent); }
+body :is(.rw-services-header p, .rw-products-header p, .projects-header p, .shadow-articles-header p) {
+  margin-top: 12px; color: var(--muted); font-size: 18px; font-weight: 400;
+}
+
+body .nav-link:is(:hover, .active), body .mobile-nav nav a:hover { color: var(--accent); }
+body .nav-link.active::after { background: var(--accent); }
+body :is(.header-contact, .hero-label, .button-icon, .mobile-call, button.mobile-menu-btn) {
+  background: var(--brand); color: #fff; box-shadow: none;
+}
+body .hero-overlay { background: linear-gradient(270deg, rgb(7 18 46 / .92), rgb(7 18 46 / .45)); }
+body .hero-right h1 { letter-spacing: 0; }
+body .hero-right p { font-size: clamp(16px, 1.5vw, 20px); font-weight: 400; }
+body :is(.hero-dot.active, .hero-social a:hover, .slider-controls button:hover) { background: var(--brand); }
+
+body .rw-stats-section { padding-block: 64px; }
+body .rw-stats-container { padding-block: 40px; border-block: 1px solid var(--line); }
+body .rw-stat-number { color: var(--accent); }
+body .rw-stat-divider { background: var(--line); }
+body :is(.rw-stat-title, .rw-about-right p, .rw-about-left p) { color: var(--muted); font-size: 17px; }
+body :is(.rw-about-left-title, .rw-manager-info strong, .rw-manager-info span) { color: var(--ink); }
+body .rw-small-label { padding: 0; background: none; color: var(--accent); }
+body :is(.rw-title-line, .rw-left-line) { background: var(--accent); height: 2px; }
+body .rw-about-image { border-radius: 999px 999px var(--radius) var(--radius); }
+
+body .rw-services-slider .rw-service-card { transform: none !important; border-radius: var(--radius); box-shadow: none; }
+body .rw-services-slider .rw-service-card:hover { transform: translateY(-8px) !important; }
+body .rw-service-card::before { display: none; }
+body .rw-service-info { border-radius: 10px; }
+body .rw-service-info h3 { font-size: 17px; }
+body .rw-service-info p { font-size: 13px; }
+body .rw-service-tag { color: var(--brand); font-size: 12px; }
+
+body :is(.rw-product-title) { color: var(--ink); font-size: 16px; }
+body .rw-sale-price { color: var(--accent); font-size: 16px; }
+body :is(.rw-product-badge, .rw-add-cart, .rw-page-btn.active, .rw-overlay-btn:hover) { background: var(--brand); color: #fff; box-shadow: none; }
+body .rw-add-cart { border-radius: 10px; font-size: 13px; }
+body .rw-add-cart:hover { background: var(--deep); }
+body .rw-page-btn:not(.active) { color: var(--ink); }
+
+body .timeline-path { stroke: var(--accent); stroke-width: 2; filter: none; }
+body :is(.path-dot, .step-icon) { background: var(--deep); border-color: var(--page); box-shadow: 0 0 0 1px var(--accent); }
+body .step-icon::after { border-color: var(--accent); }
+body .step-content h3 { color: var(--ink); }
+body .process-step .step-content { background: transparent; border: 0; box-shadow: none; }
+body .process-step::before { color: var(--brand); border-color: var(--brand); }
+body .process-timeline::before { background: var(--accent); }
+body :is(.project-button, .all-projects, .slider-btn:hover) { background: var(--brand); color: #fff; box-shadow: none; }
+body .slider-btn:not(:hover) { color: var(--brand); }
+body .projects-note span, body .shadow-article-line { background: var(--accent); }
+body .shadow-article-card, body .shadow-article-media { border-radius: var(--radius); }
+body .shadow-articles-more a { border-color: var(--accent); color: var(--accent); background: transparent; }
+body .shadow-articles-more a:hover, body .shadow-article-arrow:hover { background: var(--brand); color: #fff; }
+
+body .rz-footer { background: var(--navy); color: #fff; border: 0; border-radius: 40px 40px 0 0; }
+body .rz-footer-container { min-height: 0; width: min(1180px, 92%); padding: 72px 0 32px; display: grid; grid-template-columns: 1fr 2fr; gap: 56px; }
+body .rz-footer-right, body .rz-footer-center { width: auto; margin: 0; padding: 0; align-items: flex-start; }
+body .rz-footer :is(.rz-logo-text strong, .rz-copyright strong) { color: #fff; }
+body .rz-footer :is(.rz-logo-text small, .rz-copyright, .rz-contact-item, .rz-footer-nav a) { color: var(--on-deep); }
+body .rz-footer :is(.rz-contact-icon, .rz-social a) { color: #fff; border-color: rgb(255 255 255 / .3); }
+body .rz-footer-button { align-self: stretch; justify-content: space-between; height: auto; padding: 28px 32px; border: 0; border-radius: var(--radius); background: var(--brand); color: #fff; font-size: clamp(24px, 3vw, 36px); font-weight: 800; }
+body .rz-footer-nav { align-self: stretch; justify-content: space-between; gap: 20px; margin-top: 32px; padding-block: 24px; border-block: 1px solid rgb(255 255 255 / .16); }
+body .rz-footer a:hover { color: #fff; }
+body .rz-social a { border-radius: 50%; }
+body .rz-social a:hover { background: var(--brand); }
+
+body :is(.site-header, .hero-section, .video-modal, .mobile-nav, .rw-about-area, .rw-special-services,
+  .process-section, .projects-section, .shadow-articles-section, .rz-footer) {
+  --gold: var(--brand); --gold-dark: var(--deep); --gold-soft: var(--accent); --rw-orange: var(--accent);
+}
+body .hero-dot.active { background: #fff; }
+body .process-step:hover .step-content h3 { color: var(--accent); }
+body .rz-footer :is(.rz-contact-item, .rz-footer-nav a):hover { color: #fff; }
+body .rz-footer-nav a::after { background: #fff; }
+body .shadow-article-category, body .shadow-article-card .shadow-article-line { color: #B9CCFF; }
+body .shadow-article-line { background: #8FAEFF; }
+body .rw-product-overlay { background: rgb(12 24 56 / .4); }
+:is(a, button):focus-visible { outline: 3px solid #5C86F5; outline-offset: 3px; }
+
+body :is(.rw-services-header, .rw-products-header, .process-header, .projects-header, .shadow-articles-header) h2::after {
+  content: ""; display: block; width: 56px; height: 4px; margin: 14px auto 0; border-radius: 4px; background: var(--accent);
+}
+
+body :is(.header-contact, .hero-button, .project-button, .all-projects, .rw-add-cart, .rz-footer-button) {
+  transition: transform .25s ease, box-shadow .25s ease, background-color .25s ease;
+}
+body :is(.header-contact, .all-projects, .rz-footer-button):hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgb(32 75 176 / .32); }
+
+body .rw-stats-section { position: relative; z-index: 2; padding: 28px 20px 40px; margin-top: 0; background: transparent; }
+body .rw-stats-container { max-width: 1120px; padding: 34px 24px; background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 18px 50px rgb(16 42 107 / .10); }
+body .rw-stat-number { letter-spacing: -1px; margin-bottom: 10px; font-variant-numeric: tabular-nums; }
+
+body .rw-services-slider { max-width: 1320px; margin-inline: auto; align-items: stretch; }
+body .rw-services-slider .rw-service-link { flex: 1 1 0; min-width: 0; }
+body .rw-services-slider .rw-service-card { width: 100%; height: 420px; }
+body .rw-service-image::after { background: linear-gradient(transparent 45%, rgb(10 22 56 / .75)); }
+body .rw-service-info { background: var(--card); }
+body .rw-service-info h3 { color: var(--ink); }
+body .rw-service-info p { color: var(--muted); }
+body .rw-service-tag { color: var(--accent); }
+body .rw-services-slider .rw-service-card:hover { box-shadow: 0 24px 48px rgb(16 42 107 / .22); }
+
+body .rw-products-grid .rw-product-card { padding: 8px 8px 12px; background: var(--card); border: 1px solid var(--line) !important; border-radius: var(--radius); transition: border-color .25s ease, box-shadow .25s ease; }
+body .rw-products-grid .rw-product-card:hover { border-color: var(--accent) !important; box-shadow: 0 16px 36px rgb(16 42 107 / .12) !important; }
+body .rw-products-grid .rw-product-card .rw-product-image { height: auto !important; max-height: none !important; aspect-ratio: 1; }
+body .rw-product-category { color: var(--muted); font-size: 12px; }
+body .rw-old-price { font-size: 12px; }
+body .rw-add-cart { height: 42px; }
+
+body .project-card { border-radius: var(--radius); }
+body .project-info { background: var(--card); }
+body .project-info h3 { color: var(--ink); }
+body .project-info p, body .projects-note p { color: var(--muted); font-size: 12px; }
+
+@media (hover: none) {
+  body .project-card .project-info { opacity: 1; visibility: visible; transform: none; }
+  body .rw-services-slider .rw-service-info p { max-height: 100px; opacity: 1; margin-top: 8px; }
+}
+
+@media (max-width: 950px) {
+  body .rw-services-slider { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+  body .rw-services-slider .rw-service-card { height: 380px; }
+}
+
+@media (max-width: 650px) {
+  body .rw-services-slider { display: flex; justify-content: flex-start; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 2px 20px; }
+  body .rw-services-slider .rw-service-link { flex: 0 0 82%; scroll-snap-align: center; }
+  body .rw-services-slider .rw-service-info p { max-height: none; opacity: 1; margin-top: 7px; }
+  body .rw-stats-section { padding: 16px 14px 32px; }
+  body .rw-stats-container { padding: 24px 12px; }
+  body .hero-right p { font-size: 15px; }
+  body .rw-products-grid .rw-add-cart { font-size: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body .process-section.is-visible :is(.process-step, .path-dot) { animation-delay: 0s; }
+}
+
+@media (max-width: 900px) {
+  body :is(.rw-special-services, .rw-products, .process-section, .projects-section, .shadow-articles-section) { padding-block: 64px; }
+  body .rz-footer-container { grid-template-columns: 1fr; gap: 32px; }
+}
+.rw-stat-item, .rw-about-content, .rw-about-image-wrap, .process-header, .process-step { opacity: 1 !important; filter: none !important; transform: none !important; transition: none !important; }
+.process-section *, .process-section *::before, .process-section *::after, .hero-label, .hero-right h1, .hero-right p, .hero-button, .hero-video-card { animation: none !important; }
+.path-dot { opacity: 1; }
+.path-dot-start { transform: translate(50%, -50%); }
+.path-dot-end { transform: translate(-50%, 50%); }
+@media (min-width: 901px) { .process-step.step-07 { transform: translateX(-50%) !important; } }
+@media (max-width: 900px) { .process-section .process-timeline::before { transform: translateX(50%); } }
+.sr { opacity: 0; translate: 0 32px; transition: opacity .6s ease, translate .6s cubic-bezier(.22,1,.36,1); }
+.sr.sr-in { opacity: 1; translate: 0 0; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+<div class="header-container">
+<a href="#" class="brand-logo"><img src="images/logo.png" data-settings-logo alt="رواد الظل"></a>
+<nav class="main-nav">
+<a href="#" class="nav-link active">الرئيسية</a>
+<a href="about.html" class="nav-link">من نحن</a>
+<a href="services.html" class="nav-link">خدماتنا</a>
+<a href="categories.html" class="nav-link">تصنيفاتنا</a>
+<a href="store.html" class="nav-link">المتجر</a>
+<a href="cart.html" class="nav-link cart-badge"><i class="fa-solid fa-cart-shopping cart-icon"></i><span class="cart-text">سلة المشتريات</span><span class="cart-count" id="cartCountBadge" style="display:none;">0</span></a>
+</nav>
+<button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الداكن"><i class="fa-solid fa-sun"></i><i class="fa-solid fa-moon"></i></button>
+<a href="cart.html" class="mobile-cart-btn" aria-label="سلة المشتريات"><i class="fa-solid fa-cart-shopping"></i><span class="mobile-cart-count" id="mobileCartCount" style="display:none;">0</span></a>
+<a href="tel:+201000000000" data-settings-href="tel:phoneIntl" class="header-contact">كلّمنا الآن</a>
+<button class="mobile-menu-btn" aria-label="فتح قائمة الأقسام"><i class="fa-solid fa-bars"></i><span class="mobile-menu-label">أقسامنا</span></button>
+</div>
+</header>
+
+<main>
+<section class="hero-section">
+<div class="hero-slides" id="heroSlides"></div>
+<div class="hero-overlay"></div>
+<div class="hero-content">
+<div class="hero-right">
+<div class="hero-label"><span class="label-icon"><i class="fa-solid fa-circle-arrow-left"></i></span><span id="heroLabel">اقرأ المزيد</span></div>
+<h1 id="heroTitle">نحو هياكل معدنية متينة<br>تصنع المستقبل</h1>
+<p id="heroDescription">في رواد الظل نقدم حلولًا معدنية متكاملة، تجمع بين القوة والدقة والجودة، من التصميم وحتى التنفيذ لتلبية مختلف احتياجات المشاريع.</p>
+<a href="services.html" class="hero-button"><span class="button-icon"><i class="fa-solid fa-arrow-left"></i></span><span>شاهد خدماتنا</span></a>
+</div>
+<div class="hero-video-card">
+<button class="video-preview" id="videoOpen"><img id="videoThumbnail" src="images/video-1.jpg" alt="مشاهدة الفيديو"><span class="play-button"><i class="fa-solid fa-play"></i></span></button>
+<div class="video-info"><p id="videoText">نقدم حلولًا متكاملة تساعد الشركات على بناء حضور قوي واحترافي.</p></div>
+<div class="slide-counter"><span id="currentSlide">01</span><b>/</b><span id="totalSlides">06</span></div>
+</div>
+</div>
+<div class="hero-social">
+<a href="#" data-settings-href="link:instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" data-settings-href="link:linkedin" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a><a href="#" data-settings-href="link:facebook" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+</div>
+<div class="slider-controls"><button id="prevSlide" aria-label="السابق"><i class="fa-solid fa-chevron-right"></i></button><button id="nextSlide" aria-label="التالي"><i class="fa-solid fa-chevron-left"></i></button></div>
+<div class="hero-dots" id="heroDots"></div>
+</section>
+</main>
+
+<div class="video-modal" id="videoModal">
+<div class="video-modal-overlay"></div>
+<div class="video-modal-content">
+<button class="video-close" id="videoClose"><i class="fa-solid fa-xmark"></i></button>
+<video id="heroVideo" controls playsinline preload="metadata"><source id="videoSource" src="" type="video/mp4">المتصفح الخاص بك لا يدعم تشغيل الفيديو.</video>
+</div>
+</div>
+
+<div class="mobile-nav" id="mobileNav">
+<div class="mobile-nav-head"><img src="images/logo.png" data-settings-logo alt="رواد الظل"><button id="mobileClose"><i class="fa-solid fa-xmark"></i></button></div>
+<nav>
+<a href="#">الرئيسية</a>
+<a href="about.html">من نحن</a>
+<a href="services.html">خدماتنا</a>
+<a href="categories.html">تصنيفاتنا</a>
+<a href="store.html">المتجر</a>
+<a href="cart.html">سلة المشتريات</a>
+</nav>
+<a href="tel:+201000000000" data-settings-href="tel:phoneIntl" class="mobile-call"><i class="fa-solid fa-phone"></i> كلّمنا الآن</a>
+</div>
+
+<section class="rw-about-area" dir="rtl">
+<div class="rw-stats-section"><div class="rw-stats-container">
+<div class="rw-stat-item"><div class="rw-stat-number">50+</div><div class="rw-stat-title">موظفاً وخبيراً متخصصاً</div></div>
+<div class="rw-stat-divider"></div>
+<div class="rw-stat-item"><div class="rw-stat-number">5000+</div><div class="rw-stat-title">مشروعاً تم إنجازه</div></div>
+<div class="rw-stat-divider"></div>
+<div class="rw-stat-item"><div class="rw-stat-number">98%</div><div class="rw-stat-title">رضا العملاء عن خدماتنا</div></div>
+<div class="rw-stat-divider"></div>
+<div class="rw-stat-item"><div class="rw-stat-number">45+</div><div class="rw-stat-title">عاماً من الخبرة في المجال</div></div>
+</div></div>
+<div class="rw-about-section"><div class="rw-about-container">
+<div class="rw-about-content rw-about-right">
+<div class="rw-small-label">من نحن</div>
+<h2 class="rw-about-title">ماذا نقدم؟</h2>
+<div class="rw-title-line"></div>
+<p>نحن في شركة رواد الظل متخصصون في تقديم أعمال الحدادة الحديثة والمبتكرة، نجمع بين القوة والجودة والأناقة والتصميم العصري، بخبرة تمتد لسنوات. نعمل بإخلاص لتلبية احتياجات عملائنا ونقدم حلولاً عملية وأنيقة تدوم طويلاً.</p>
+<div class="rw-manager">
+<div class="rw-manager-image"><img src="https://rowadalthil.com/wp-content/uploads/2026/08/83c11a59-19b5-4342-a1d1-24a560a4a5b7-683x1024.png" alt="رئيس العمل"></div>
+<div class="rw-manager-info"><strong>اسلام موسى</strong><span>رئيس العمل</span></div>
+</div>
+</div>
+<div class="rw-about-image-wrap"><div class="rw-about-image"><img src="https://rowadalthil.com/wp-content/uploads/2026/08/construction_photo_only.png" alt="أعمال رواد الظل" loading="lazy"></div></div>
+<div class="rw-about-content rw-about-left">
+<div class="rw-left-line"></div>
+<h2 class="rw-about-left-title">مهمتنا</h2>
+<p>في رواد الظل نحول أفكار عملائنا إلى أعمال حدادة تجمع بين الجودة، المتانة، والتصميم العصري. نهتم بكل تفصيلة لنقدم حلولاً عملية وأنيقة تضيف قيمة حقيقية لكل مكان.</p>
+<h2 class="rw-about-left-title rw-message-title">رسالتنا</h2>
+<p>رسالتنا هي تقديم أعمال حدادة تجمع بين الجودة العالية، الدقة في التنفيذ، والتصميم العصري، مع الالتزام باحتياجات عملائنا وتقديم حلول متينة وآمنة تدوم طويلاً.</p>
+</div>
+</div></div>
+</section>
+
+<section class="rw-special-services" dir="rtl">
+<div class="rw-services-container">
+<div class="rw-services-header"><h2>خدماتنا <span>المتخصصة</span></h2><p>نقدم حلولاً متكاملة في أعمال الحدادة الحديثة والمظلات والهياكل المعدنية، من التصميم والتصنيع وحتى التركيب والتنفيذ، بجودة عالية ودقة في كل تفصيلة.</p></div>
+<div class="rw-services-slider" id="rwServicesSlider">
+<a href="shamasy.html" class="rw-service-link">
+  <article class="rw-service-card card-1">
+    <div class="rw-service-image"><img src="https://www.tenteks.com.tr/wp-content/uploads/2025/09/Pergola-Sistemleri-Ne-Kadar-Dayanir-e1759187663355.png" alt="أنظمة التظليل الحديثة" loading="lazy"></div>
+    <div class="rw-service-info"><h3>أنظمة التظليل الحديثة</h3><p>تركيب وتصنيع الشماسي التجارية والمنزلية بتصميمات هندسية مبتكرة توفر الحماية القصوى والأناقة.</p><span class="rw-service-tag">الشماسي</span></div>
+  </article>
+</a>
+<a href="sawatir.html" class="rw-service-link">
+  <article class="rw-service-card card-2">
+    <div class="rw-service-image"><img src="https://umbrellas-aptekar.com/wp-content/uploads/wgregwhwrh.jpg" alt="السواتر القماشية والإنشائية" loading="lazy"></div>
+    <div class="rw-service-info"><h3>السواتر القماشية والإنشائية</h3><p>حلول عصرية وعملية لتأمين الخصوصية وتغطية المساحات باستخدام خامات عالية الجودة ومقاومة للعوامل الجوية.</p><span class="rw-service-tag">السواتر</span></div>
+  </article>
+</a>
+<a href="athath.html" class="rw-service-link">
+  <article class="rw-service-card card-3">
+    <div class="rw-service-image"><img src="https://furniture-saudia.com/wp-content/uploads/2026/03/1684.webp" alt="الأثاث المعدني العصري" loading="lazy"></div>
+    <div class="rw-service-info"><h3>الأثاث المعدني العصري</h3><p>تصاميم مخصصة للأثاث المعدني الداخلي والخارجي تجمع بين قوة التحمل ورقي المظهر.</p><span class="rw-service-tag">أثاث معدني</span></div>
+  </article>
+</a>
+<a href="kretal.html" class="rw-service-link">
+  <article class="rw-service-card card-4">
+    <div class="rw-service-image"><img src="https://thehunter.pro/wp-content/uploads/2025/05/46646416.jpg" alt="أعمال الكريتال والفورجيه" loading="lazy"></div>
+    <div class="rw-service-info"><h3>أعمال الكريتال والفورجيه</h3><p>نضع لمسة فنية فريدة عبر أعمال المشغولات المعدنية المشكلة يدوياً وآلياً لنضيف طابعاً فخماً على واجهات ومداخل المباني.</p><span class="rw-service-tag">كريتال وفورجيه</span></div>
+  </article>
+</a>
+<a href="manshaat.html" class="rw-service-link">
+  <article class="rw-service-card card-5">
+    <div class="rw-service-image"><img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=85" alt="قسم المنشآت المعدنية" loading="lazy"></div>
+    <div class="rw-service-info"><h3>قسم المنشآت المعدنية</h3><p>نبتكر وننفذ أضخم الهياكل المعدنية والإنشائية بأعلى معايير الدقة الهندسية والسلامة، مثل الهياكل الحديدية للأسقف والمستودعات والمنشآت التجارية والصناعية.</p><span class="rw-service-tag">الهياكل المعدنية</span></div>
+  </article>
+</a>
+</div>
+</div>
+</section>
+
+<section class="rw-products" dir="rtl">
+<div class="rw-products-wrap">
+<div class="rw-products-header"><h2>أحدث المنتجات</h2><p>تصفح أحدث منتجات متجرنا</p></div>
+<div class="rw-products-grid" id="rwProductsGrid"></div>
+<div class="rw-pagination" id="rwPagination"></div>
+</div>
+</section>
+
+<section class="process-section" id="processSection" dir="rtl">
+<div class="process-container">
+<div class="process-header"><h2 class="process-title">كيف نعمل؟</h2></div>
+<div class="process-timeline">
+<svg class="timeline-svg" viewBox="0 0 1400 620" preserveAspectRatio="none" aria-hidden="true"><path class="timeline-path" d="M 1360 85 H 280 C 165 85 165 300 280 300 H 1120 C 1285 300 1285 520 1120 520 H 45"/></svg>
+<span class="path-dot path-dot-start"></span>
+<div class="process-step step-01"><div class="step-icon"><svg viewBox="0 0 48 48"><rect x="13" y="8" width="22" height="30" rx="2"/><path d="M18 5h12"/><path d="M18 16h12"/><path d="M18 22h12"/><path d="M18 28h8"/></svg></div><div class="step-content"><h3>استلام الطلب</h3></div></div>
+<div class="process-step step-02"><div class="step-icon"><svg viewBox="0 0 48 48"><rect x="13" y="8" width="22" height="30" rx="2"/><path d="M18 5h12"/><path d="M18 16h12"/><path d="M18 22h12"/><path d="M18 28h8"/></svg></div><div class="step-content"><h3>تحديد موعد المعاينة</h3></div></div>
+<div class="process-step step-03"><div class="step-icon"><svg viewBox="0 0 48 48"><path d="M7 22L24 8l17 14"/><path d="M11 20v20h26V20"/><path d="M19 40V27h10v13"/></svg></div><div class="step-content"><h3>المعاينة والقياسات</h3></div></div>
+<div class="process-step step-04"><div class="step-icon"><svg viewBox="0 0 48 48"><path d="M8 16l5-7h22l5 7-16 5z"/><path d="M8 16v22h32V16"/><path d="M24 21v17"/></svg></div><div class="step-content"><h3>اعتماد الخامات</h3></div></div>
+<div class="process-step step-05"><div class="step-icon"><svg viewBox="0 0 48 48"><path d="M29 7a9 9 0 0 0-7 13L8 34a4 4 0 0 0 6 6l14-14a9 9 0 0 0 13-7l-7 4-5-5z"/><path d="M31 31l9 9"/><path d="M36 26l5-5"/></svg></div><div class="step-content"><h3>التصنيع والتجهيز</h3></div></div>
+<div class="process-step step-06"><div class="step-icon"><svg viewBox="0 0 48 48"><path d="M29 7a9 9 0 0 0-7 13L8 34a4 4 0 0 0 6 6l14-14a9 9 0 0 0 13-7l-7 4-5-5z"/><circle cx="34" cy="34" r="7"/><path d="M34 30v8"/><path d="M30 34h8"/></svg></div><div class="step-content"><h3>التركيب والتنفيذ</h3></div></div>
+<div class="process-step step-07"><div class="step-icon"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16"/><path d="M16 24l5 5 11-12"/></svg></div><div class="step-content"><h3>المراجعة والتسليم</h3></div></div>
+<span class="path-dot path-dot-end"></span>
+</div>
+</div>
+</section>
+
+<section class="projects-section" dir="rtl">
+<div class="projects-header"><span class="projects-small-title">أحدث أعمالنا</span><h2>أحدث <span>مشاريعنا</span></h2><p>نفخر بتنفيذ مجموعة متنوعة من المشاريع التي تعكس جودة عملنا واهتمامنا بأدق التفاصيل.</p></div>
+<div class="projects-slider-wrapper">
+<button class="slider-btn slider-next" type="button" aria-label="التالي"><span>←</span></button>
+<div class="projects-slider"><div class="projects-track" id="projectsTrack"></div></div>
+<button class="slider-btn slider-prev" type="button" aria-label="السابق"><span>→</span></button>
+</div>
+<div class="projects-bottom">
+<div class="projects-note"><span></span><p>اسحب يميناً ويساراً لاستكشاف المشاريع</p><span></span></div>
+<a href="#" class="all-projects"><span>عرض جميع المشاريع</span><b>←</b></a>
+</div>
+</section>
+
+<section class="shadow-articles-section" dir="rtl">
+<div class="shadow-articles-container">
+<div class="shadow-articles-header"><h2>مقالاتنا</h2><p>استكشف مجموعتنا من المقالات التي تعكس خبرتنا وتميزنا</p></div>
+<div class="shadow-articles-slider" id="shadowArticlesSlider">
+<article class="shadow-article-card shadow-article-side"><div class="shadow-article-media">
+  <img src="images/article-1.jpg" alt="الحفل السنوي 2026"><div class="shadow-article-overlay"></div><button class="shadow-article-arrow shadow-arrow-right" type="button" aria-label="السابق"><span></span></button>
+  <div class="shadow-article-info"><span class="shadow-article-category">فعاليات</span><h3>الحفل السنوي 2026</h3><span class="shadow-article-year">2026</span><div class="shadow-article-line"></div></div>
+</div></article>
+<article class="shadow-article-card shadow-article-center"><div class="shadow-article-media">
+  <img src="images/article-2.jpg" alt="احتفالية 2025"><div class="shadow-article-overlay"></div>
+  <div class="shadow-article-info"><span class="shadow-article-category">فعاليات</span><h3>احتفالية 2025</h3><span class="shadow-article-year">2025</span><div class="shadow-article-line"></div></div>
+</div></article>
+<article class="shadow-article-card shadow-article-side"><div class="shadow-article-media">
+  <img src="images/article-3.jpg" alt="احتفالنا بعيد الفطر 2025"><div class="shadow-article-overlay"></div><button class="shadow-article-arrow shadow-arrow-left" type="button" aria-label="التالي"><span></span></button>
+  <div class="shadow-article-info"><span class="shadow-article-category">فعاليات</span><h3>احتفالنا بعيد الفطر 2025</h3><span class="shadow-article-year">2025</span><div class="shadow-article-line"></div></div>
+</div></article>
+</div>
+<div class="shadow-articles-more"><a href="articles-list.html"><span>المزيد</span><span class="shadow-more-arrow"></span></a></div>
+</div>
+</section>
+
+<footer class="rz-footer" id="contact" dir="rtl">
+<div class="rz-footer-container">
+<div class="rz-footer-right">
+<a href="/" class="rz-footer-logo"><div class="rz-logo-text"><strong data-settings="siteName">رواد الظل</strong><small data-settings="siteNameEn">ROAD ALZILL</small></div></a>
+<a href="mailto:info@roadalzill.com" data-settings-href="mailto:email" class="rz-contact-item"><span class="rz-contact-text" data-settings="email">info@roadalzill.com</span><span class="rz-contact-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3 7l9 7 9-7"/></svg></span></a>
+<a href="tel:+201000000000" data-settings-href="tel:phoneIntl" class="rz-contact-item"><span class="rz-contact-text" data-settings="phone">01000000000</span><span class="rz-contact-icon"><svg viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.5a15 15 0 0 0 6 6l1.5-2 4 1.5v3c0 1.1-.9 2-2 2C11 19.5 4.5 13 4.5 5.5c0-1.1.9-2 2-2z"/></svg></span></a>
+<div class="rz-contact-item rz-address"><span class="rz-contact-text" data-settings="address">مصر - القاهرة</span><span class="rz-contact-icon"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.3"/></svg></span></div>
+</div>
+<div class="rz-footer-center">
+<a href="tel:+201000000000" data-settings-href="tel:phoneIntl" class="rz-footer-button"><span class="rz-button-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M11 6l-6 6 6 6"/></svg></span><span>تواصل معنا</span></a>
+<nav class="rz-footer-nav">
+<a href="/">الرئيسية</a>
+<a href="about.html">من نحن</a>
+<a href="services.html">خدماتنا</a>
+<a href="store.html">المتجر</a>
+<a href="cart.html">السلة</a>
+</nav>
+<div class="rz-social"><a href="#" data-settings-href="link:facebook" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-3 0-5 2-5 5v3H6v4h3v5h4v-5h3l1-4h-4V9c0-.7.3-1 1-1z"/></svg></a><a href="#" data-settings-href="link:instagram" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3.5"/><circle cx="17.3" cy="6.8" r="1"/></svg></a><a href="#" data-settings-href="link:twitter" aria-label="X"><svg viewBox="0 0 24 24"><path d="M5 4l14 16"/><path d="M19 4L5 20"/></svg></a><a href="#" data-settings-href="link:linkedin" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6 9v9"/><path d="M6 6.5v.1"/><path d="M10 18v-5a3 3 0 0 1 6 0v5"/><path d="M10 9v9"/><rect x="3" y="3" width="18" height="18" rx="3"/></svg></a></div>
+<div class="rz-copyright">جميع الحقوق محفوظة لشركة <strong>رواد الظل</strong> © 2026</div>
+</div>
+</div>
+</footer>
+
+<script src="script.js"></script>
+<script src="cart.js"></script>
+<script src="products.js"></script>
+<script src="articles.js"></script>
+<script src="dark-mode.js"></script>
+<script src="projects.js"></script>
+<script src="services.js"></script>
+<script src="hero.js"></script>
+<script>
+(function () {
+  const source = document.getElementById('cartCountBadge');
+  const target = document.getElementById('mobileCartCount');
+  if (!source || !target) return;
+  function sync() {
+    target.textContent = source.textContent;
+    target.style.display = source.style.display;
+  }
+  sync();
+  new MutationObserver(sync).observe(source, { childList: true, characterData: true, subtree: true, attributes: true, attributeFilter: ['style'] });
+})();
+</script>
+<script src="settings-loader.js"></script>
+<script>
+(() => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(({ isIntersecting, target }) => {
+      if (!isIntersecting) return;
+      target.classList.add('sr-in');
+      observer.unobserve(target);
+    });
+  }, { rootMargin: '0px 0px -60px 0px' });
+  document.querySelectorAll('.rw-stats-container, .rw-about-container, .rw-services-container, .rw-products-wrap, .process-container, .projects-header, .projects-slider-wrapper, .projects-bottom, .shadow-articles-container, .rz-footer-container').forEach((el) => {
+    el.classList.add('sr');
+    observer.observe(el);
+  });
+})();
+</script>
+</body>
+</html>

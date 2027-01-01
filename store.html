@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متجر الحديد والمظلات | رواد الظل</title>
+<meta name="description" content="اطلب منتجات الحديد والمظلات والأثاث المعدني من متجر رواد الظل.">
+<link rel="canonical" href="https://rowadalthil.com/store.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="متجر الحديد والمظلات | رواد الظل">
+<meta property="og:description" content="اطلب منتجات الحديد والمظلات والأثاث المعدني من متجر رواد الظل.">
+<meta property="og:url" content="https://rowadalthil.com/store.html">
+<meta property="og:image" content="https://rowadalthil.com/images/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="dark-mode.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="footer.css">
+<link rel="stylesheet" href="store.css">
+</head>
+<body class="st">
+<script src="site-header.js"></script>
+
+<main>
+<section class="st-hero">
+<div class="st-tile st-tile-a"><b>+45</b>سنة خبرة في الحديد</div>
+<div class="st-tile st-tile-b"><b><i class="fa-solid fa-ruler-combined"></i></b>شغل على مقاس مكانك</div>
+<h1>متجر حديد وديكور<br><span class="st-circle">هيعجبك<svg viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M150 9C90-2 12 10 7 40s55 37 108 33 82-20 76-41S140 6 62 12"/></svg></span> أكيد</h1>
+<p class="st-lead">تصفّح كل المنتجات المتاحة واختار اللي يناسبك.</p>
+<svg class="st-doodle" viewBox="0 0 90 60" aria-hidden="true"><path d="M5 48C25 60 52 42 44 30S24 44 44 50s30-16 36-40M68 15l13-7 2 15"/></svg>
+</section>
+<div class="st-w">
+<div class="st-bar">
+<div class="st-search"><i class="fa-solid fa-magnifying-glass"></i><input type="text" id="storeSearch" placeholder="ابحث عن منتج..." aria-label="ابحث عن منتج"></div>
+<select id="storeCategoryFilter" aria-label="التصنيف"><option value="">كل التصنيفات</option></select>
+</div>
+<div class="st-chips" id="storeChips"></div>
+<div class="rw-products-grid" id="storeGrid"><div class="rw-products-empty">جاري تحميل المنتجات...</div></div>
+<div class="rw-pagination" id="storePagination"></div>
+</div>
+</main>
+
+<script src="cart.js"></script>
+<script>window.API_BASE = "";</script>
+<script src="store.js"></script>
+<script src="store.js"></script>
+<script src="settings-loader.js"></script>
+<script>
+/* أزرار التصنيفات: بتتبني من القايمة اللي store.js بيملاها */
+(() => {
+  const select = document.getElementById('storeCategoryFilter');
+  const box = document.getElementById('storeChips');
+  const mark = () => [...box.children].forEach((b) => b.setAttribute('aria-pressed', b.value === select.value));
+  const build = () => {
+    box.replaceChildren(...[...select.options].map((o) => {
+      const b = document.createElement('button');
+      b.type = 'button'; b.value = o.value; b.textContent = o.textContent;
+      b.onclick = () => {
+        select.value = o.value;
+        select.dispatchEvent(new Event('input', { bubbles: true }));
+        select.dispatchEvent(new Event('change', { bubbles: true }));
+      };
+      return b;
+    }));
+    mark();
+  };
+  select.addEventListener('change', mark);
+  new MutationObserver(build).observe(select, { childList: true });
+  build();
+})();
+</script>
+</body>
+</html>

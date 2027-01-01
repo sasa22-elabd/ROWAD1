@@ -1,0 +1,9 @@
+<footer class="ft" id="contact" dir="rtl"><div class="w">
+<div class="ft-cta"><div><h2>عندك بوابة أو شغل حديد؟</h2><p>ابعتلنا صورة المكان والمقاس التقريبي.</p></div><div class="ft-btns"><a class="wa" data-wa href="https://wa.me/201000000000" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> واتساب</a><a class="ghost" href="tel:+201000000000" data-settings-href="tel:phoneIntl"><i class="fa-solid fa-phone"></i> اتصل بينا</a></div></div>
+<div class="ft-main"><a href="index.html" class="ft-logo rz-logo-text"><strong data-settings="siteName">رواد الظل</strong><small data-settings="siteNameEn">ROAD ALZILL</small></a>
+<nav><a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a href="services.html">خدماتنا</a><a href="categories.html">تصنيفاتنا</a><a href="store.html">المتجر</a><a href="cart.html">السلة</a></nav></div>
+<div class="ft-info"><a href="tel:+201000000000" data-settings-href="tel:phoneIntl"><i class="fa-solid fa-phone"></i><span data-settings="phone">01000000000</span></a><a href="mailto:info@roadalzill.com" data-settings-href="mailto:email"><i class="fa-solid fa-envelope"></i><span data-settings="email">info@roadalzill.com</span></a><span><i class="fa-solid fa-location-dot"></i><span data-settings="address">مصر - القاهرة</span></span><span class="ft-copy">© 2026 <span data-settings="siteName">رواد الظل</span></span></div>
+</div></footer>
+<script>
+fetch('/api/settings').then(r=>r.json()).then(d=>{const n=String(d&&d.whatsapp||'').replace(/\D/g,'');if(n)document.querySelectorAll('[data-wa]').forEach(a=>a.href='https://wa.me/'+n)}).catch(()=>{});
+</script>

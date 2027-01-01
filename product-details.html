@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="pageTitle">تفاصيل المنتج | رواد الظل</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="footer.css">
+<link rel="stylesheet" href="dark-mode.css">
+<style>
+:root { --brand:#204BB0; --deep:#102A6B; --navy:#0C1838; --page:#fff; --soft:#F3F5FB; --card:#fff; --ink:#101828; --muted:#5B6780; --line:#DCE3F2; --accent:#204BB0; }
+html[data-theme="dark"] { --page:#0A1020; --soft:#111A31; --card:#17213B; --ink:#EAEFFA; --muted:#A9B5D0; --line:#24304F; --accent:#8FAEFF; }
+body { background:var(--soft) !important; color:var(--ink) !important; }
+.pd-page { width:min(1180px,92%); margin-inline:auto; font-family:"zain","Cairo",Tahoma,sans-serif; }
+.pd-page { padding:28px 0 24px; min-height:60vh; }
+.pd-loading, .pd-not-found { padding:120px 20px; text-align:center; color:var(--muted); font-size:18px; }
+.pd-not-found a { color:var(--accent) !important; }
+.pd-breadcrumb { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:22px; color:var(--muted); font-size:14px; }
+.pd-breadcrumb a:hover { color:var(--accent); }
+.pd-wrap { display:grid; grid-template-columns:1.15fr 1fr; gap:56px; align-items:start; }
+.pd-media { position:sticky; top:110px; aspect-ratio:4/5; max-height:680px; width:100%; overflow:hidden; border-radius:4px; background:var(--card); }
+.pd-media img { width:100%; height:100%; object-fit:cover; }
+.pd-category { color:var(--muted); font-size:15px; }
+.pd-title { margin:6px 0 20px; font-size:clamp(30px,3.6vw,46px); line-height:1.35; font-weight:900; }
+.pd-price-row { display:flex; flex-wrap:wrap; align-items:baseline; gap:14px; padding-block:20px; border-block:1px solid var(--line); }
+.pd-price-now { font-size:34px; font-weight:900; color:var(--accent); }
+.pd-price-old { color:var(--muted); text-decoration:line-through; }
+.pd-discount-badge { display:inline-block; margin-top:14px; padding:3px 10px; border-radius:2px; background:var(--navy); color:#fff; font-size:13px; }
+.pd-description { margin:22px 0 28px; color:var(--muted); font-size:18px; line-height:2; white-space:pre-line; }
+.pd-qty-row { display:flex; align-items:center; gap:18px; margin-bottom:16px; font-weight:800; }
+.pd-qty-control { display:flex; border:1px solid var(--line); border-radius:4px; background:var(--card); }
+.pd-qty-control button { width:46px; height:46px; border:0; background:none; color:var(--ink); font-size:20px; cursor:pointer; }
+.pd-qty-control input { width:52px; border:0; background:none; color:var(--ink); text-align:center; font:800 17px "Cairo",sans-serif; }
+.pd-actions { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.pd-btn { display:flex; align-items:center; justify-content:center; gap:10px; min-height:54px; padding:8px 14px; border:1px solid var(--line); border-radius:4px; font:800 16px "zain","Cairo",sans-serif; cursor:pointer; transition:background-color .2s, border-color .2s; }
+.pd-btn-cart, .pd-added-msg { grid-column:1 / -1; }
+.pd-btn-cart { border-color:var(--brand); background:var(--brand); color:#fff; }
+.pd-btn-cart:hover { background:var(--deep); }
+.pd-btn-whatsapp-contact, .pd-btn-whatsapp-order { color:var(--ink) !important; }
+.pd-btn-whatsapp-contact:hover, .pd-btn-whatsapp-order:hover { border-color:var(--accent); }
+.pd-actions .fa-whatsapp { color:#22A45D; font-size:20px; }
+.pd-actions .pd-added-msg { display:none !important; }
+.pd-page { padding-bottom:88px; }
+@media (max-width:850px) { .pd-wrap { grid-template-columns:1fr; gap:24px; } .pd-media { position:static; } }
+@media (max-width:450px) { .pd-actions { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<script src="site-header.js"></script>
+
+<main class="pd-page" id="productDetailsPage">
+  <div class="pd-loading">جاري تحميل بيانات المنتج...</div>
+</main>
+
+
+<script src="cart.js"></script>
+<script src="product-details.js"></script>
+<script src="gallery.js"></script>
+<script src="settings-loader.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+/* ألوان الأدمن = ألوان الموقع. اربطه بعد admin.css */
+:root{--gold:#204BB0;--gold-2:#3562C8;--gold-light:#EAF0FF;--bg:#F3F5FB;--border:#DCE3F2;--text:#101828;--muted:#5B6780}
+.login-screen{background:radial-gradient(circle at 85% 0,#1B3478,transparent 45%),#080F22}
+.login-screen::before,.login-screen::after{display:none}
+.login-box button[type="submit"],.btn-primary,.settings-save-btn{background:#204BB0;box-shadow:none}
+.login-box button[type="submit"]:hover,.btn-primary:hover,.settings-save-btn:hover{background:#102A6B;box-shadow:0 10px 24px rgb(32 75 176/.25)}
+.login-box input:focus,.search-box input:focus,.modal-box :is(input,textarea,select):focus,.settings-field input:focus,.rich-editor:focus{border-color:#204BB0;box-shadow:0 0 0 3px rgb(32 75 176/.15)}
+.sidebar{background:#0C1838;border:0}
+.sidebar-logo{border-color:rgb(255 255 255/.14)}
+.sidebar-logo strong{color:#fff}
+.sidebar-logo span{color:#C5D2F2}
+.nav-btn,.nav-btn.active i{color:#C5D2F2}
+.nav-btn:hover{background:rgb(255 255 255/.08);color:#fff}
+.nav-btn.active{background:#204BB0;color:#fff;box-shadow:none}
+.nav-btn.active i{color:#fff}
+.logout-btn{background:rgb(255 255 255/.08);color:#C5D2F2}
+.settings-card,.settings-card h3,.settings-field input,.seo-box{border-color:#DCE3F2}
+.settings-card,.settings-card:hover{box-shadow:0 8px 24px rgb(16 42 107/.07)}
+.settings-card h3,.seo-box-title,.seo-box label,.settings-field label,.logo-placeholder span{color:#102A6B}
+.settings-card h3 i{background:#EAF0FF;color:#204BB0}
+.settings-field input{background:#F8FAFF;color:#101828}
+.input-icon i,.logo-placeholder,.logo-placeholder i,.logo-placeholder small{color:#204BB0}
+.logo-dropzone{background:#F3F5FB;border-color:#B7C6EC}
+.logo-dropzone:hover,.pagination button:hover:not(:disabled),.page-btn:hover:not(:disabled){border-color:#204BB0}
+::-webkit-scrollbar-thumb:hover{background:#204BB0}

@@ -1,0 +1,1027 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>المنشآت المعدنية | رواد الظل</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="dark-mode.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="footer.css" />
+    <style>
+      :root {
+        --brand: #204bb0;
+        --navy: #0c1838;
+        --page: #fcfcff;
+        --soft: #f1f4fd;
+        --card: #fff;
+        --ink: #0c1838;
+        --muted: #5b6780;
+        --line: #c3cce4;
+        --accent: #204bb0;
+        --gold: #204bb0;
+        --gold-dark: #102a6b;
+      }
+      html[data-theme="dark"] {
+        --page: #0a1020;
+        --soft: #111a31;
+        --card: #17213b;
+        --ink: #eaeffa;
+        --muted: #a9b5d0;
+        --line: #34416a;
+        --accent: #8faeff;
+      }
+      body {
+        background: var(--page);
+        color: var(--ink);
+        font-family: zain, Cairo, sans-serif;
+      }
+      body :is(.header-contact, .mobile-call, button.mobile-menu-btn) {
+        background: var(--brand);
+        color: #fff;
+        box-shadow: none;
+      }
+      .sw {
+        overflow: hidden;
+      }
+      .sw * {
+        box-sizing: border-box;
+      }
+      .w {
+        width: min(1140px, 90%);
+        margin-inline: auto;
+      }
+      .sw h1,
+      .sw h2,
+      .sw h3,
+      .sw p {
+        margin: 0;
+      }
+      .hero {
+        padding: 44px 0 40px;
+        background: radial-gradient(600px 420px at 90% 20%, #8faeff38, transparent),
+          radial-gradient(600px 420px at 8% 70%, #204bb024, transparent);
+      }
+      .note {
+        display: table;
+        margin-inline: auto 46%;
+        background: #c9d8ff;
+        color: #0c1838;
+        padding: 5px 20px;
+        border-radius: 10px;
+        rotate: -4deg;
+        font-size: 17px;
+      }
+      .deck {
+        position: relative;
+        margin-top: 20px;
+        padding-bottom: 40px;
+      }
+      .sw svg {
+        position: absolute;
+        inset: auto 0 0;
+        width: 100%;
+        height: 100%;
+        fill: none;
+        stroke: var(--accent);
+        stroke-width: 1.5;
+        stroke-dasharray: 6 7;
+        opacity: 0.45;
+      }
+      .cards {
+        position: relative;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        align-items: center;
+      }
+      .tc {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 12px;
+        aspect-ratio: 1;
+        padding: 16px;
+        border-radius: 26px;
+        transition:
+          rotate 1s ease,
+          translate 1s ease;
+      }
+      .tc h3 {
+        align-self: flex-start;
+        background: #fff;
+        color: #0c1838;
+        border-radius: 99px;
+        padding: 3px 16px;
+        font-size: 16px;
+        font-weight: 600;
+      }
+      .sw .tc img {
+        width: 100%;
+        height: 64%;
+        object-fit: cover;
+        border-radius: 18px;
+      }
+      .tc:hover {
+        translate: 0 -10px;
+        rotate: 0deg;
+      }
+      .t0 {
+        background: #8faeff;
+        rotate: 10deg;
+      }
+      .t1 {
+        background: #204bb0;
+        rotate: -3deg;
+        scale: 1.04;
+      }
+      .t1 h3 {
+        background: none;
+        color: #fff;
+        font-size: 24px;
+        line-height: 1.35;
+        border-radius: 0;
+        padding: 0;
+      }
+      .sw .t1 img {
+        height: 56%;
+      }
+      .t2 {
+        background: #c9d8ff;
+        rotate: 9deg;
+      }
+      .t3 {
+        background: #0c1838;
+        rotate: -9deg;
+      }
+      .title {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 24px;
+        margin-top: 36px;
+      }
+      .sw h1 {
+        font-size: clamp(40px, 6.4vw, 84px);
+        font-weight: 700;
+        line-height: 1.3;
+      }
+      .go {
+        background: var(--brand);
+        color: #fff;
+        padding: 13px 26px;
+        border-radius: 99px;
+        font-size: 17px;
+      }
+      .title p {
+        font-size: 16px;
+        line-height: 1.5;
+      }
+      .down {
+        margin-inline-start: auto;
+        width: 44px;
+        height: 44px;
+        display: grid;
+        place-items: center;
+        border-radius: 50%;
+        border: 1px solid var(--accent);
+        color: var(--accent);
+        box-shadow:
+          0 -22px 0 -1px var(--page),
+          0 -22px 0 0 var(--line),
+          0 -44px 0 -1px var(--page),
+          0 -44px 0 0 var(--line);
+      }
+      .gets {
+        position: relative;
+        width: min(1140px, 90%);
+        height: 420px;
+        margin: 70px auto;
+        direction: ltr;
+        scroll-margin-top: 100px;
+      }
+      .sw .gets h2 {
+        position: absolute;
+        left: 50%;
+        top: 56%;
+        translate: -50% -50%;
+        width: max-content;
+        direction: rtl;
+        font-size: clamp(28px, 3vw, 40px);
+        font-weight: 600;
+        line-height: 1.4;
+      }
+      .gets em {
+        position: absolute;
+        left: -58px;
+        top: 6px;
+        display: grid;
+        place-items: center;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background: #c9d8ff;
+        color: #204bb0;
+        font-style: normal;
+        rotate: -18deg;
+      }
+      .gets ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      .gets li {
+        position: absolute;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        direction: rtl;
+        white-space: nowrap;
+        border: 1px solid var(--line);
+        background: var(--card);
+        border-radius: 99px;
+        padding: 9px 22px;
+        font-size: 16px;
+        transition: translate 0.8s ease;
+      }
+      .gets li:hover {
+        translate: 0 -6px;
+      }
+      .gets li i {
+        width: 22px;
+        height: 22px;
+        background: var(--brand);
+        clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+      }
+      .gets li:nth-child(even) i {
+        background: #8faeff;
+      }
+      .c0 {
+        left: 19%;
+        top: 6%;
+      }
+      .c1 {
+        left: 55%;
+        top: 5%;
+      }
+      .c2 {
+        left: 37%;
+        top: 23%;
+      }
+      .c3 {
+        left: 68%;
+        top: 30%;
+      }
+      .c4 {
+        left: 3%;
+        top: 40%;
+      }
+      .c5 {
+        left: 80%;
+        top: 55%;
+      }
+      .c6 {
+        left: 7%;
+        top: 76%;
+      }
+      .c7 {
+        left: 66%;
+        top: 82%;
+      }
+      .fmt {
+        background: var(--soft);
+        padding: 56px 0;
+      }
+      .sw .big {
+        font-size: clamp(30px, 4.6vw, 60px);
+        font-weight: 700;
+        line-height: 1.35;
+      }
+      .big span {
+        display: block;
+        color: var(--accent);
+        font-weight: 400;
+      }
+      .two {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+        margin-top: 30px;
+      }
+      .two img {
+        width: 100%;
+        aspect-ratio: 16/9;
+        object-fit: cover;
+        border-radius: 18px;
+        display: block;
+      }
+      .sw .two h3 {
+        display: inline-block;
+        margin-top: 14px;
+        background: #c9d8ff;
+        color: #0c1838;
+        padding: 5px 18px;
+        border-radius: 14px;
+        font-size: 21px;
+        font-weight: 600;
+      }
+      .sw .two p {
+        margin-top: 10px;
+        font-size: 16px;
+        color: var(--muted);
+      }
+      .sec {
+        padding-top: 72px;
+      }
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+        list-style: none;
+        padding: 0;
+        margin-top: 30px;
+      }
+      .steps li {
+        background: var(--soft);
+        border-radius: 22px;
+        padding: 22px;
+      }
+      .steps b {
+        font-size: 30px;
+        color: var(--accent);
+      }
+      .sw .steps p {
+        color: var(--muted);
+        margin-top: 6px;
+      }
+      .gal {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+        margin-top: 30px;
+      }
+      .gal button {
+        border: 0;
+        padding: 0;
+        background: none;
+        color: inherit;
+        font:
+          600 17px zain,
+          Cairo;
+        text-align: right;
+        cursor: zoom-in;
+      }
+      .gal img {
+        width: 100%;
+        aspect-ratio: 4/3;
+        object-fit: cover;
+        border-radius: 18px;
+        display: block;
+      }
+      .gal span {
+        display: block;
+        padding-top: 10px;
+      }
+      .sw > section:nth-last-child(2) {
+        padding-bottom: 80px;
+      }
+      dialog {
+        margin: auto;
+        border: 0;
+        padding: 0;
+        background: none;
+      }
+      dialog img {
+        max-width: 92vw;
+        max-height: 88vh;
+      }
+      dialog::backdrop {
+        background: #050a19e6;
+      }
+      @media (max-width: 900px) {
+        .cards {
+          grid-template-columns: 1fr 1fr;
+          gap: 10px;
+        }
+        .t1 h3 {
+          font-size: 17px;
+        }
+        .note {
+          margin-inline: auto;
+        }
+        .gets {
+          height: auto;
+          direction: rtl;
+        }
+        .sw .gets svg {
+          display: none;
+        }
+        .sw .gets h2 {
+          position: static;
+          translate: none;
+          width: auto;
+          text-align: center;
+          margin-bottom: 22px;
+        }
+        .gets em {
+          display: none;
+        }
+        .gets ul {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 8px;
+        }
+        .gets li {
+          position: static;
+          padding: 7px 14px;
+          font-size: 14px;
+        }
+        .two,
+        .gal {
+          grid-template-columns: 1fr;
+        }
+        .steps {
+          grid-template-columns: 1fr 1fr;
+        }
+        .down {
+          display: none;
+        }
+      }
+
+      .way {
+        position: relative;
+        height: 460px;
+        margin: 30px auto;
+        max-width: 1400px;
+        direction: ltr;
+        scroll-margin-top: 100px;
+        background: radial-gradient(360px 260px at 14% 62%, #8faeff2e, transparent),
+          radial-gradient(420px 260px at 50% 85%, #c9d8ff59, transparent),
+          radial-gradient(320px 240px at 90% 25%, #204bb014, transparent);
+      }
+      .way .lines {
+        position: absolute;
+        inset: 20px 0;
+        width: 100%;
+        height: calc(100% - 40px);
+        fill: none;
+        stroke: var(--accent);
+        stroke-width: 1;
+        stroke-dasharray: 5 6;
+        opacity: 0.28;
+        animation: flow 3s linear infinite;
+      }
+      .way .lines path {
+        vector-effect: non-scaling-stroke;
+      }
+      @keyframes flow {
+        to {
+          stroke-dashoffset: -33;
+        }
+      }
+      .ask {
+        position: absolute;
+        left: 50%;
+        top: 64%;
+        translate: -50% -50%;
+        direction: rtl;
+      }
+      .sw .ask h2 {
+        font-size: clamp(28px, 3.2vw, 42px);
+        font-weight: 500;
+        line-height: 1.4;
+        white-space: nowrap;
+      }
+      .way .smile {
+        position: absolute;
+        inset: 8px auto auto -66px;
+        width: 52px;
+        height: 52px;
+        opacity: 1;
+        fill: none;
+        stroke: #0c1838;
+        stroke-width: 2.2;
+        stroke-linecap: round;
+        stroke-dasharray: none;
+        rotate: -14deg;
+        animation: tilt 5s ease-in-out infinite;
+      }
+      .way .smile circle {
+        fill: #c9d8ff;
+        stroke: #204bb0;
+      }
+      @keyframes tilt {
+        50% {
+          rotate: 10deg;
+        }
+      }
+      .way ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      .way li {
+        position: absolute;
+        translate: -50% -50%;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        direction: rtl;
+        white-space: nowrap;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 99px;
+        padding: 8px 26px 8px 22px;
+        font-size: 15px;
+        animation: drift 6s ease-in-out calc(var(--i) * -0.8s) infinite;
+        transition:
+          border-color 0.5s,
+          box-shadow 0.5s;
+      }
+      .way li:hover {
+        border-color: var(--brand);
+        box-shadow: 0 12px 28px #204bb024;
+      }
+      .way li svg {
+        position: static;
+        width: 27px;
+        height: 27px;
+        opacity: 1;
+        stroke: #0c1838;
+        stroke-width: 1;
+        stroke-dasharray: none;
+        transition: rotate 0.9s;
+      }
+      .way li:hover svg {
+        rotate: 90deg;
+      }
+      @keyframes drift {
+        50% {
+          transform: translateY(-7px);
+        }
+      }
+      @media (max-width: 900px) {
+        .way {
+          height: auto;
+          width: 92%;
+          padding: 20px 0;
+        }
+        .way .lines,
+        .way .smile {
+          display: none;
+        }
+        .ask {
+          position: static;
+          translate: none;
+          text-align: center;
+          margin-bottom: 20px;
+        }
+        .way ul {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 8px;
+          direction: rtl;
+        }
+        .way li {
+          position: static;
+          translate: none;
+          font-size: 14px;
+          padding: 6px 14px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .way li,
+        .way .lines,
+        .way .smile {
+          animation: none;
+        }
+      }
+
+      /* ===== الخلفيات ===== */
+      .hero, .way, .fmt, .sw .sec { position: relative; isolation: isolate; }
+      .hero::before, .way::before, .fmt::before, .sw .sec::before {
+        content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 100vw; translate: -50% 0;
+        z-index: -1; pointer-events: none;
+      }
+      /* الواجهة: إضاءة ناعمة وشبكة رسم هندسي خفيفة */
+      .hero { background: none; }
+      .hero::before {
+        background:
+          radial-gradient(ellipse 46% 60% at 88% 18%, #8faeff4d, transparent 70%),
+          radial-gradient(ellipse 42% 55% at 8% 62%, #204bb033, transparent 70%),
+          radial-gradient(ellipse 50% 40% at 50% 8%, #c9d8ff66, transparent 70%);
+      }
+      /* إيه اللي مستنيك */
+      .way { background: none; }
+      .way::before {
+        background:
+          radial-gradient(ellipse 30% 50% at 14% 60%, #8faeff38, transparent 70%),
+          radial-gradient(ellipse 36% 48% at 52% 62%, #c9d8ff70, transparent 70%),
+          radial-gradient(ellipse 28% 46% at 88% 30%, #204bb01f, transparent 70%);
+      }
+      /* أنواع المنشآت: خلفية متدرجة بخطوط مائلة زي ألواح الصاج */
+      .fmt { background: none; }
+      .fmt::before {
+        background:
+          repeating-linear-gradient(115deg, transparent 0 34px, #204bb00a 34px 35px),
+          radial-gradient(ellipse 45% 70% at 100% 0, #8faeff40, transparent 70%),
+          linear-gradient(180deg, #eef2fd, #f6f8fe 60%, #e9eefc);
+        border-block: 1px solid #204bb01a;
+      }
+      /* خطوات التنفيذ: نقط */
+      .sw .fmt + .sec::before {
+        background-image: radial-gradient(#204bb02b 1px, transparent 1.5px);
+        background-size: 24px 24px;
+        -webkit-mask-image: radial-gradient(ellipse 60% 85% at 15% 30%, #000, transparent);
+        mask-image: radial-gradient(ellipse 60% 85% at 15% 30%, #000, transparent);
+      }
+      .steps li { background: linear-gradient(160deg, #fff, var(--soft)); border: 1px solid #204bb01f; }
+      /* المعرض */
+      .sw .sec + .sec::before {
+        background:
+          radial-gradient(ellipse 40% 55% at 92% 40%, #8faeff30, transparent 70%),
+          radial-gradient(ellipse 45% 55% at 6% 85%, #c9d8ff66, transparent 70%);
+      }
+      /* الوضع الداكن */
+      html[data-theme="dark"] .fmt::before {
+        background:
+          repeating-linear-gradient(115deg, transparent 0 34px, #8faeff0d 34px 35px),
+          radial-gradient(ellipse 45% 70% at 100% 0, #204bb059, transparent 70%),
+          linear-gradient(180deg, #111a31, #0e162b);
+      }
+      html[data-theme="dark"] .hero::before { opacity: 0.55; }
+      html[data-theme="dark"] .way::before { opacity: 0.4; }
+      html[data-theme="dark"] .steps li { background: var(--soft); border-color: var(--line); }
+
+      /* خط واصل من زرار المعاينة للنص */
+      @media (min-width: 901px) {
+        .title h1 { order: 1; }
+        .title .go { order: 2; }
+        .title p { order: 4; }
+        .title .down { order: 5; margin-inline-start: 0; }
+        .title::after {
+          content: ""; order: 3; flex: 1; min-width: 60px; height: 9px;
+          margin-inline-start: -24px; margin-inline-end: -10px;
+          background:
+            radial-gradient(circle closest-side, var(--accent) 90%, transparent) left center / 9px 9px no-repeat,
+            linear-gradient(var(--accent), var(--accent)) center / 100% 1px no-repeat;
+        }
+      }
+
+
+      /* الخط المتحرك واصل بين العناصر */
+      .way .lines { inset: 0; height: 100%; opacity: 0.55; stroke-width: 1.3; }
+
+      /* الخط بعرض الشاشة كلها، من غير أطراف سايبة */
+      .way .lines { left: 50%; width: 100vw; translate: -50% 0; }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-container">
+        <a href="index.html" class="brand-logo"
+          ><img src="images/logo.png" data-settings-logo alt="رواد الظل" /><span class="brand-name"
+            ><strong data-settings="siteName">رواد الظل</strong
+            ><small data-settings="siteNameEn">ROAD ALZILL</small></span
+          ></a
+        >
+        <nav class="main-nav">
+          <span class="nav-pill" aria-hidden="true"></span><a href="index.html" class="nav-link">الرئيسية</a
+          ><a href="about.html" class="nav-link">من نحن</a
+          ><a href="services.html" class="nav-link active">خدماتنا</a
+          ><a href="categories.html" class="nav-link">تصنيفاتنا</a
+          ><a href="store.html" class="nav-link">المتجر</a
+          ><a href="cart.html" class="nav-link cart-badge"
+            ><i class="fa-solid fa-cart-shopping cart-icon"></i><span class="cart-text">سلة المشتريات</span
+            ><span class="cart-count" id="cartCountBadge" style="display: none">0</span></a
+          >
+        </nav>
+        <a href="cart.html" class="mobile-cart-btn" aria-label="سلة المشتريات"
+          ><i class="fa-solid fa-cart-shopping"></i
+          ><span class="mobile-cart-count" id="mobileCartCount" style="display: none">0</span></a
+        ><a href="tel:+201000000000" data-settings-href="tel:phoneIntl" class="header-contact"
+          ><i class="fa-solid fa-phone"></i> كلّمنا الآن</a
+        >
+        <button class="mobile-menu-btn" aria-label="فتح قائمة الأقسام">
+          <i class="fa-solid fa-bars"></i><span class="mobile-menu-label">أقسامنا</span></button
+        ><button type="button" class="cord" id="themeToggle" aria-label="تبديل الوضع الداكن">
+          <span class="cord-knob"></span>
+        </button>
+      </div>
+    </header>
+    <main class="sw">
+      <section class="hero">
+        <div class="w">
+          <span class="note">دليلك لعالم المنشآت المعدنية</span>
+          <div class="deck">
+            <svg viewBox="0 0 1000 330" preserveAspectRatio="none" aria-hidden="true">
+              <path
+                d="M980 270C900 340 800 300 830 240S760 180 700 260 560 340 520 270 400 220 330 290 200 290 190 220 60 250 40 310"
+              />
+            </svg>
+            <div class="cards" id="gF">
+              <a class="tc t0" data-wa href="https://wa.me/201000000000" target="_blank" rel="noopener"
+                ><h3>هياكل معدنية</h3>
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7dgMHW37lSrBIdym8Ysr4gpJ3y-AKBOIIE5uiQMZbVSHLH3h4ZjdP8S6C&s=10"
+                  alt="هياكل معدنية" /></a
+              ><a class="tc t1" data-wa href="https://wa.me/201000000000" target="_blank" rel="noopener"
+                ><h3>طوّر مشروعك بمنشأة قوية</h3>
+                <img
+                  src="https://tfaselalhkeh.com/wp-content/uploads/2023/11/cloudkisser-hangar-exterior-closed-1.jpg"
+                  alt="طوّر مشروعك بمنشأة قوية" /></a
+              ><a class="tc t2" data-wa href="https://wa.me/201000000000" target="_blank" rel="noopener"
+                ><h3>أسقف معدنية</h3>
+                <img src="https://ar.prefabrikyapi.com/img/2015/04/celik-cati.jpg" alt="أسقف معدنية" /></a
+              ><a class="tc t3" data-wa href="https://wa.me/201000000000" target="_blank" rel="noopener"
+                ><h3>منشآت تجارية</h3>
+                <img
+                  src="https://xtdsteel.com/wp-content/uploads/2026/06/Steel-Construction-Service.webp"
+                  alt="منشآت تجارية"
+              /></a>
+            </div>
+          </div>
+          <div class="title">
+            <h1>منشآت_معدنية</h1>
+            <a class="go" data-wa href="https://wa.me/201000000000" target="_blank" rel="noopener"
+              >اطلب معاينة لمشروعك</a
+            >
+            <p>ابدأ مشروعك<br />على أساس قوي النهارده</p>
+            <a class="down" href="#gets" aria-label="انزل لتحت">↓</a>
+          </div>
+        </div>
+      </section>
+      <section class="way" id="gets">
+        <svg class="lines" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M-30 255C-11 235 52 161 85 135C118 109 150 100 170 98C190 96 203 108 208 120C213 132 193 164 200 172C207 180 224 182 250 169C276 156 320 120 355 95C390 70 432 33 463 22C494 11 526 17 540 28C554 39 557 68 545 90C533 112 498 138 470 160C442 182 404 198 378 222C352 246 327 283 312 305C297 327 286 344 290 355C294 366 312 374 335 374C358 374 382 377 425 355C468 333 552 282 596 244C640 206 665 156 690 130C715 104 733 93 747 89C761 85 772 96 776 108C780 120 765 151 770 162C775 173 789 180 805 172C821 164 842 137 865 115C888 93 912 52 940 38C968 24 1019 31 1035 30" />
+        </svg>
+        <div class="ask">
+          <h2>إيه اللي مستنيك<br />مع رواد الظل؟</h2>
+          <svg class="smile" viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="24" cy="24" r="21" />
+            <path d="M17 15v6M29 14v6M13 28q11 13 23-2M11 30l5-4M33 23l5 5" />
+          </svg>
+        </div>
+        <ul>
+          <li style="left: 27%; top: 24%; --i: 0">
+            <svg viewBox="0 0 24 24" style="fill: #8FAEFF" aria-hidden="true">
+              <path d="M12 1Q14 10 23 12Q14 14 12 23Q10 14 1 12Q10 10 12 1Z" /></svg
+            >معاينة الموقع
+          </li>
+          <li style="left: 65%; top: 22%; --i: 1">
+            <svg viewBox="0 0 24 24" style="fill: #204BB0" aria-hidden="true">
+              <path d="M12 1Q14 10 23 12Q14 14 12 23Q10 14 1 12Q10 10 12 1Z" /></svg
+            >تصميم حسب المشروع
+          </li>
+          <li style="left: 48%; top: 37%; --i: 2">
+            <svg viewBox="0 0 24 24" style="fill: #C9D8FF" aria-hidden="true">
+              <path d="M12 1Q14 10 23 12Q14 14 12 23Q10 14 1 12Q10 10 12 1Z" /></svg
+            >دقة في المقاسات
+          </li>
+          <li style="left: 77%; top: 41%; --i: 3">
+            <svg viewBox="0 0 24 24" style="fill: #8FAEFF" aria-hidden="true">
+              <path d="M12 1Q14 10 23 12Q14 14 12 23Q10 14 1 12Q10 10 12 1Z" /></svg
+            >تصنيع وتجهيز
+          </li>
+          <li style="left: 16%; top: 48%; --i: 4">
+            <svg viewBox="0 0 24 24" style="fill: #C9D8FF" aria-hidden="true">
+              <path d="M12 1Q14 10 23 12Q14 14 12 23Q10 14 1 12Q10 10 12 1Z" /></svg
+            >حلول مخصصة
+          </li>
+          <li style="left: 86%; top: 58%; --i: 5">
+            <svg viewBox="0 0 24 24" style="fill: #204BB0" aria-hidden="true">
+              <path d="M12 1Q14 10 23 12Q14 14 12 23Q10 14 1 12Q10 10 12 1Z" /></svg
+            >تركيب احترافي
+          </li>
+          <li style="left: 21%; top: 73%; --i: 6">
+            <svg viewBox="0 0 24 24" style="fill: #8FAEFF" aria-hidden="true">
+              <path d="M12 1Q14 10 23 12Q14 14 12 23Q10 14 1 12Q10 10 12 1Z" /></svg
+            >متابعة مراحل التنفيذ
+          </li>
+          <li style="left: 77%; top: 77%; --i: 7">
+            <svg viewBox="0 0 24 24" style="fill: #C9D8FF" aria-hidden="true">
+              <path d="M12 1Q14 10 23 12Q14 14 12 23Q10 14 1 12Q10 10 12 1Z" /></svg
+            >تسليم متكامل
+          </li>
+        </ul>
+      </section>
+      <section class="fmt">
+        <div class="w">
+          <h2 class="big">اختار المنشأة المناسبة ليك<span>حسب طبيعة مشروعك</span></h2>
+          <div class="two" id="gT">
+            <article>
+              <img
+                src="https://tfaselalhkeh.com/wp-content/uploads/2023/11/cloudkisser-hangar-exterior-closed-1.jpg"
+                alt="صناعية"
+              />
+              <h3>صناعية</h3>
+              <p>مستودعات وهناجر للتشغيل والتخزين.</p>
+            </article>
+            <article>
+              <img
+                src="https://egyptiangerman-eg.com/wp-content/uploads/2024/08/%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9-11.jpg"
+                alt="تجارية"
+              />
+              <h3>تجارية</h3>
+              <p>هياكل للمحلات والمشاريع التجارية.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="w sec">
+        <h2 class="big">إزاي بننفذ<span>مشروعك</span></h2>
+        <ol class="steps">
+          <li>
+            <b>01</b>
+            <h3>دراسة المشروع</h3>
+            <p>نفهم الاحتياج وطبيعة الموقع.</p>
+          </li>
+          <li>
+            <b>02</b>
+            <h3>التصميم</h3>
+            <p>نجهز الحل المناسب.</p>
+          </li>
+          <li>
+            <b>03</b>
+            <h3>التصنيع</h3>
+            <p>نصنع ونجهز العناصر المعدنية.</p>
+          </li>
+          <li>
+            <b>04</b>
+            <h3>التركيب</h3>
+            <p>نركب الهيكل ونسلمه.</p>
+          </li>
+        </ol>
+      </section>
+      <section class="w sec">
+        <h2 class="big">شوف<span>من أعمالنا</span></h2>
+        <div class="gal" id="gW">
+          <button type="button">
+            <img
+              src="https://tfaselalhkeh.com/wp-content/uploads/2023/11/cloudkisser-hangar-exterior-closed-1.jpg"
+              alt="مستودعات معدنية"
+            /><span>مستودعات معدنية</span></button
+          ><button type="button">
+            <img src="https://ar.prefabrikyapi.com/img/2015/04/celik-cati.jpg" alt="أسقف معدنية" /><span
+              >أسقف معدنية</span
+            ></button
+          ><button type="button">
+            <img
+              src="https://xtdsteel.com/wp-content/uploads/2026/06/Steel-Construction-Service.webp"
+              alt="منشآت تجارية"
+            /><span>منشآت تجارية</span>
+          </button>
+        </div>
+      </section>
+      <dialog><img alt="" /></dialog>
+    </main>
+    <div class="mobile-nav" id="mobileNav">
+      <div class="mobile-nav-head">
+        <img src="images/logo.png" data-settings-logo alt="رواد الظل" /><button id="mobileClose">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <nav>
+        <a href="index.html" class="nav-link">الرئيسية</a><a href="about.html" class="nav-link">من نحن</a
+        ><a href="services.html" class="nav-link active">خدماتنا</a
+        ><a href="categories.html" class="nav-link">تصنيفاتنا</a
+        ><a href="store.html" class="nav-link">المتجر</a><a href="cart.html">سلة المشتريات</a>
+      </nav>
+      <a href="tel:+201000000000" data-settings-href="tel:phoneIntl" class="mobile-call"
+        ><i class="fa-solid fa-phone"></i> كلّمنا الآن</a
+      >
+    </div>
+    <footer class="ft" id="contact">
+      <div class="w">
+        <div class="ft-cta">
+          <div>
+            <h2>عندك مشروع منشأة معدنية؟</h2>
+            <p>ابعتلنا صورة المكان والمقاس التقريبي.</p>
+          </div>
+          <div class="ft-btns">
+            <a class="wa" data-wa href="https://wa.me/201000000000" target="_blank" rel="noopener"
+              ><i class="fa-brands fa-whatsapp"></i> واتساب</a
+            ><a class="ghost" href="tel:+201000000000" data-settings-href="tel:phoneIntl"
+              ><i class="fa-solid fa-phone"></i> اتصل بينا</a
+            >
+          </div>
+        </div>
+        <div class="ft-main">
+          <a href="index.html" class="ft-logo rz-logo-text"
+            ><strong data-settings="siteName">رواد الظل</strong
+            ><small data-settings="siteNameEn">ROAD ALZILL</small></a
+          >
+          <nav>
+            <a href="index.html" class="nav-link">الرئيسية</a><a href="about.html" class="nav-link">من نحن</a
+            ><a href="services.html" class="nav-link active">خدماتنا</a
+            ><a href="categories.html" class="nav-link">تصنيفاتنا</a
+            ><a href="store.html" class="nav-link">المتجر</a><a href="cart.html">السلة</a>
+          </nav>
+        </div>
+        <div class="ft-info">
+          <a href="tel:+201000000000" data-settings-href="tel:phoneIntl"
+            ><i class="fa-solid fa-phone"></i><span data-settings="phone">01000000000</span></a
+          ><a href="mailto:info@roadalzill.com" data-settings-href="mailto:email"
+            ><i class="fa-solid fa-envelope"></i><span data-settings="email">info@roadalzill.com</span></a
+          ><span
+            ><i class="fa-solid fa-location-dot"></i><span data-settings="address">مصر - القاهرة</span></span
+          ><span class="ft-copy">© 2026 رواد الظل</span>
+        </div>
+      </div>
+    </footer>
+    <script>
+      /* رقم الواتساب من إعدادات لوحة التحكم */
+      const setWa = () =>
+        fetch("/api/settings")
+          .then((r) => r.json())
+          .then((d) => {
+            const n = String(d.whatsapp || "").replace(/\D/g, "");
+            if (n) document.querySelectorAll("[data-wa]").forEach((a) => (a.href = "https://wa.me/" + n));
+          })
+          .catch(() => {});
+      setWa();
+
+      /* تكبير صور المعرض */
+      const zoom = document.querySelector("dialog");
+      const gallery = document.getElementById("gW");
+      gallery.onclick = (e) => {
+        const img = e.target.closest("button")?.querySelector("img");
+        if (img) {
+          zoom.firstElementChild.src = img.src;
+          zoom.showModal();
+        }
+      };
+      zoom.onclick = () => zoom.close();
+
+      /* التعديل من الأدمن: قسم المشاريع، والتصنيف بيحدد مكان الصورة */
+      const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => "&#" + c.charCodeAt(0) + ";");
+      const url = (v) => (/^(https?:|data:|\/)/.test(v) ? v : v.includes("/") ? "/" + v : "/uploads/" + v);
+
+      /* بنملا الكارت الموجود ببيانات المشروع، فالتصميم يفضل زي ما هو */
+      const fill = (id, list) => {
+        if (!list.length) return;
+        const box = document.getElementById(id);
+        const templates = [...box.children];
+        box.replaceChildren(
+          ...list.map((p, i) => {
+            const el = templates[i % templates.length].cloneNode(true);
+            const img = el.querySelector("img");
+            img.src = url(p.img);
+            img.alt = p.title || "";
+            const title = el.querySelector("h3, span");
+            if (title) title.textContent = p.title || "";
+            const desc = el.querySelector("p");
+            if (desc) desc.textContent = p.description || "";
+            return el;
+          }),
+        );
+      };
+
+      fetch("/api/projects")
+        .then((r) => {
+          if (!r.ok) throw r.status;
+          return r.json();
+        })
+        .then((d) => {
+          const all = (Array.isArray(d) ? d : d.projects || d.data || d.rows || [])
+            .map((p) => ({
+              ...p,
+              tag: String(p.tag || p.category || ""),
+              img: p.image || p.imageUrl || p.image_url,
+            }))
+            .filter((p) => p.img && /منش[آا]ت/.test(p.tag))
+            .sort((a, b) => (+a.order || 0) - (+b.order || 0));
+          const by = (re) => all.filter((p) => re.test(p.tag));
+          fill("gF", by(/حلول/));
+          fill("gT", by(/أنواع|انواع/));
+          fill(
+            "gW",
+            all.filter((p) => !/حلول|أنواع|انواع/.test(p.tag)),
+          );
+          setWa();
+        })
+        .catch(console.error);
+    </script>
+    <script src="script.js"></script>
+    <script src="cart.js"></script>
+    <script src="dark-mode.js"></script>
+    <script src="settings-loader.js"></script>
+    <script src="site-header.js"></script>
+    <script src="header-cord.js"></script>
+    <script>
+      const a = document.getElementById("cartCountBadge"),
+        m = document.getElementById("mobileCartCount"),
+        s = () => {
+          m.textContent = a.textContent;
+          m.style.display = a.style.display;
+        };
+      s();
+      new MutationObserver(s).observe(a, { childList: true, subtree: true, attributes: true });
+    </script>
+  </body>
+</html>

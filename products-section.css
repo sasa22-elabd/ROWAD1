@@ -1,0 +1,218 @@
+/* سيكشن "أحدث المنتجات": يتحمّل بعد كل الـ CSS */
+html body .rw-products.rw-products.rw-products {
+  padding: 96px 0;
+  background: #F3F5FB;
+  color: #0C1838;
+}
+html body .rw-products.rw-products .rw-products-header { border-bottom-color: #DCE3F2; }
+html body .rw-products.rw-products .rw-products-header h2 { color: #0C1838; }
+html body .rw-products.rw-products .rw-products-header p { color: #5B6780; }
+html body .rw-products.rw-products .sol-btn { background: #0C1838; color: #fff; }
+html body .rw-products.rw-products .sol-btn i { background: #fff; color: #0C1838; }
+
+/* الشبكة */
+html body .rw-products #rwProductsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+#rwProductsGrid > .rw-products-empty { grid-column: 1 / -1; color: #5B6780 !important; }
+
+/* الكارت */
+html body .rw-products #rwProductsGrid > [data-pc] {
+  display: flex;
+  flex-direction: column;
+  aspect-ratio: auto;
+  height: 100% !important;
+  padding: 10px;
+  overflow: hidden !important;
+  text-align: right;
+  color: #0C1838;
+  background: #fff;
+  border: 1px solid #DCE3F2 !important;
+  border-radius: 20px;
+  transition: border-color .25s, box-shadow .25s;
+}
+html body .rw-products #rwProductsGrid > [data-pc]:hover {
+  border-color: #204BB0 !important;
+  box-shadow: 0 24px 48px rgb(16 42 107 / .14) !important;
+}
+
+/* الصورة: كاملة من غير قص */
+html body .rw-products #rwProductsGrid [data-pc] .pc-media {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 1;
+  flex-shrink: 0;
+  overflow: hidden !important;
+  background: #F7F8FC;
+  border-radius: 14px;
+}
+html body .rw-products #rwProductsGrid [data-pc] .pc-media::after { display: none !important; }
+html body .rw-products #rwProductsGrid [data-pc] .pc-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  scale: 1;
+}
+
+/* البيانات */
+html body .rw-products #rwProductsGrid [data-pc] .pc-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+  padding: 14px 6px 4px;
+}
+/* لو البيانات جوه wrapper واحد من products.js */
+html body .rw-products #rwProductsGrid [data-pc] .pc-body > .rw-product-content {
+  position: static;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100%;
+  padding: 0;
+}
+html body .rw-products #rwProductsGrid [data-pc] .pc-cat {
+  order: -1;
+  margin: 0;
+  padding: 0;
+  background: none;
+  color: #204BB0;
+  font-size: 14px;
+  font-weight: 700;
+}
+html body .rw-products #rwProductsGrid [data-pc] .pc-title {
+  margin: 0;
+  color: #0C1838;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.5;
+  white-space: normal;
+}
+html body .rw-products #rwProductsGrid [data-pc] .pc-price {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: baseline;
+  gap: 10px;
+  height: auto;
+  margin: 0;
+  color: #0C1838;
+  font-size: 20px;
+  font-weight: 900;
+}
+html body .rw-products #rwProductsGrid [data-pc] .pc-price * { color: inherit; font-size: inherit; }
+html body .rw-products #rwProductsGrid [data-pc] .pc-price :is(del, [class*="old"]) { color: #8791A8; font-size: 15px; font-weight: 500; }
+
+/* زرار السلة: ظاهر دايماً */
+html body .rw-products #rwProductsGrid [data-pc] .pc-cart {
+  width: 100%;
+  height: 44px !important;
+  margin: auto 0 0 !important;
+  flex-shrink: 0;
+  opacity: 1 !important;
+  border: 0;
+  border-radius: 12px;
+  background: #0C1838;
+  color: #fff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+}
+html body .rw-products #rwProductsGrid [data-pc] :is(.pc-cart:hover, .pc-cart.added) { background: #204BB0; }
+
+@media (max-width: 1000px) {
+  html body .rw-products #rwProductsGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+}
+@media (max-width: 650px) {
+  html body .rw-products.rw-products.rw-products { padding: 60px 0; }
+  html body .rw-products #rwProductsGrid > [data-pc] { padding: 6px; border-radius: 14px; }
+  html body .rw-products #rwProductsGrid [data-pc] .pc-body { padding: 10px 4px 4px; }
+  html body .rw-products #rwProductsGrid [data-pc] .pc-title { font-size: 15px; }
+  html body .rw-products #rwProductsGrid [data-pc] .pc-price { font-size: 17px; }
+  html body .rw-products #rwProductsGrid [data-pc] .pc-cart { height: 42px !important; font-size: 12px; }
+}
+
+/* الوضع الداكن */
+html[data-theme="dark"] body .rw-products.rw-products.rw-products { background: #0A1020; }
+html[data-theme="dark"] body .rw-products.rw-products .rw-products-header { border-bottom-color: #24304F; }
+html[data-theme="dark"] body .rw-products.rw-products .rw-products-header h2 { color: #EAEFFA; }
+html[data-theme="dark"] body .rw-products.rw-products .rw-products-header p { color: #A9B5D0; }
+html[data-theme="dark"] body .rw-products #rwProductsGrid > [data-pc] { background: #17213B; border-color: #24304F !important; }
+html[data-theme="dark"] body .rw-products #rwProductsGrid [data-pc] .pc-media { background: #111A31; }
+html[data-theme="dark"] body .rw-products #rwProductsGrid [data-pc] :is(.pc-title, .pc-price) { color: #EAEFFA; }
+html[data-theme="dark"] body .rw-products #rwProductsGrid [data-pc] .pc-cat { color: #8FAEFF; }
+html[data-theme="dark"] body .rw-products #rwProductsGrid [data-pc] .pc-cart:not(:hover, .added) { background: #EAEFFA; color: #0C1838; }
+
+/* ===== شكل الكارت: صورة كاملة + لوحة كحلي بقصّة معدنية ===== */
+html body .rw-products #rwProductsGrid > [data-pc] {
+  padding: 0;
+  background: #0C1838;
+  border: 0 !important;
+  border-radius: 6px;
+  clip-path: polygon(28px 0, 100% 0, 100% calc(100% - 28px), calc(100% - 28px) 100%, 0 100%, 0 28px);
+  box-shadow: none !important;
+}
+html body .rw-products #rwProductsGrid [data-pc] .pc-media { border-radius: 0; }
+html body .rw-products #rwProductsGrid [data-pc] .pc-media img { transition: scale .6s cubic-bezier(.22,1,.36,1); }
+html body .rw-products #rwProductsGrid [data-pc]:hover .pc-media img { scale: 1.06; }
+
+html body .rw-products #rwProductsGrid [data-pc] .pc-body {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto auto 1fr;
+  align-items: end;
+  gap: 4px 12px;
+  padding: 20px;
+}
+/* خط أزرق بيتمد مع الـ hover */
+html body .rw-products #rwProductsGrid [data-pc] .pc-body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 64px;
+  height: 4px;
+  background: #5C86F5;
+  transition: width .4s cubic-bezier(.22,1,.36,1);
+}
+html body .rw-products #rwProductsGrid [data-pc]:is(:hover, :focus-within) .pc-body::before { width: 100%; }
+/* أي wrapper جوه البيانات يختفي من الترتيب */
+html body .rw-products #rwProductsGrid [data-pc] .pc-body div:has(.pc-title, .pc-price, .pc-cart):not(.pc-title, .pc-price, .pc-cart) { display: contents; }
+
+html body .rw-products #rwProductsGrid [data-pc] .pc-cat { grid-area: 1 / 1 / 2 / -1; color: #9DB6FF; font-size: 13px; font-weight: 400; }
+html body .rw-products #rwProductsGrid [data-pc] .pc-title { grid-area: 2 / 1 / 3 / -1; color: #fff; font-size: 21px; }
+html body .rw-products #rwProductsGrid [data-pc] .pc-price { grid-area: 3 / 1; color: #fff; font-size: 26px; margin-top: 10px; }
+html body .rw-products #rwProductsGrid [data-pc] .pc-cart {
+  grid-area: 3 / 2;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px !important;
+  margin: 0 !important;
+  padding: 0;
+  border-radius: 4px;
+  background: #fff;
+  color: #0C1838;
+  font-size: 0;
+}
+html body .rw-products #rwProductsGrid [data-pc] .pc-cart svg { width: 21px; height: 21px; }
+html body .rw-products #rwProductsGrid [data-pc] .pc-cart:is(:hover, .added) { background: #5C86F5; color: #fff; }
+
+@media (max-width: 650px) {
+  html body .rw-products #rwProductsGrid [data-pc] .pc-body { padding: 14px 10px; gap: 2px 6px; }
+  html body .rw-products #rwProductsGrid [data-pc] .pc-title { font-size: 15px; }
+  html body .rw-products #rwProductsGrid [data-pc] .pc-price { font-size: 17px; }
+  html body .rw-products #rwProductsGrid [data-pc] .pc-cart { width: 38px; height: 38px !important; }
+}
